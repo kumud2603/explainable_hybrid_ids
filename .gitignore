@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+env/
+
+# Data (too large for git)
+data/raw/CIC-IDS2017/*.csv
+data/raw/NSL-KDD/*.txt
+data/processed/
+
+# Models (too large for git)
+models/*.joblib
+models/*.keras
+models/*.h5
+models/*.json
+
+# SHAP plots (generated at runtime)
+static/shap_plots/*.png
+
+# Logs
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
